@@ -43,11 +43,8 @@ Cada item vira um repositório com README, diagrama, passo a passo para reproduz
 |---|---|
 | [pokeRLA_av3](https://github.com/gabrielftxraa/pokeRLA_av3) | Jogo de batalha por turnos em JavaScript puro, feito no terminal, para a disciplina de Raciocínio Lógico e Algorítmico |
 
-<!-- Adicione aqui o HonoR e o projeto "Visão..." quando os repositórios forem públicos e tiverem README. -->
 
 ## Estudando agora
-
-Mantenha só o que você de fato estiver estudando:
 
 - Wazuh e detecção de ameaças
 - MITRE ATT&CK
