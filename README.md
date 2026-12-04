@@ -57,4 +57,4 @@ Documento tudo que construo: objetivo, arquitetura, como reproduzir e o que deu 
 
 ## Contato
 
-- LinkedIn: [cole aqui o link do seu perfil]
+- LinkedIn: https://www.linkedin.com/in/gabriel-ferreira-83607b25a/
