@@ -35,8 +35,6 @@ Cada item vira um repositório com README, diagrama, passo a passo para reproduz
 - [ ] **Rede segmentada:** pfSense/OPNsense, VLANs e Suricata
 - [ ] **Web security com correção:** vulnerabilidades do OWASP Top 10 exploradas em ambiente local e corrigidas no código
 
-> Marque cada item e adicione o link do repositório quando ele estiver publicado.
-
 ### Já publicados
 
 | Projeto | O que é |
